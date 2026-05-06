@@ -1,4 +1,4 @@
-ESP32 / RP2040 - LORA APRS Wachdog on PIC12F508 / PIC12C508 / PIC12F509 / PIC12F519
+ESP32 / RP2040 - LORA APRS Watchdog on PIC12F508 / PIC12C508 / PIC12F509 / PIC12F519
 
 ============================================================================
 
